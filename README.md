@@ -22,7 +22,7 @@ and reusable component system. MVVM architecture with mock data.
 - Swift
 - SwiftUI
 - MVVM
-- Atomic Design
+- Components
 - Mock Data
 
 ## Design

@@ -25,6 +25,15 @@ and reusable component system. MVVM architecture with mock data.
 - Components
 - Mock Data
 
+## Getting Started
+
+1. Clone the repository.
+2. Open `PackageFlow.xcodeproj` in Xcode.
+3. Select an iPhone simulator running iOS 17.6 or later.
+4. Press `Cmd + R` to build and run the app.
+
+The app uses mock data and requires no API keys.
+
 ## Design
 
 Designed in Figma before development.  

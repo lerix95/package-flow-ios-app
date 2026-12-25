@@ -1,4 +1,4 @@
-# PackageFlow (iOS 17+)
+# PackageFlow (iOS 17.6+)
 
 SwiftUI app built with atomic design: Atoms, Molecules, and 
 Organisms. Features delivery tracking UI, onboarding flow, 
